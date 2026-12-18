@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reset | Compuestos de investigación con COA por lote</title>
+<meta name="claude:search" content="Página de aterrizaje en español para Reset, una tienda mexicana de compuestos y reactivos de laboratorio solo para investigación. Muestra categorías, control de calidad por HPLC, pasos de pedido y preguntas frecuentes. Diseño azul claro y limpio, similar a una tienda de reactivos científicos.">
+<meta name="description" content="Compuestos y reactivos para investigación in vitro, con Certificado de Análisis por lote y envío desde Monterrey.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --brand:#1657D0;--brand-d:#0F3F9E;--bg:#F6F8FC;--surface:#FFFFFF;--ink:#0E1A33;--muted:#55627D;--line:#DCE3F0;--tint:#E8EFFC;--on-brand:#FFFFFF;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--brand:#5B8DF0;--brand-d:#8DB0F7;--bg:#0A1226;--surface:#111C38;--ink:#EAF0FF;--muted:#9AA9C8;--line:#22305A;--tint:#16254A;--on-brand:#0A1226}}
+:root[data-theme="dark"]{--brand:#5B8DF0;--brand-d:#8DB0F7;--bg:#0A1226;--surface:#111C38;--ink:#EAF0FF;--muted:#9AA9C8;--line:#22305A;--tint:#16254A;--on-brand:#0A1226}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:17px;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:21px;letter-spacing:-.02em;text-decoration:none}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;font-size:15px;color:var(--muted);font-weight:500}
+nav a:hover{color:var(--brand)}
+.btn{display:inline-block;background:var(--brand);color:var(--on-brand);padding:13px 24px;border-radius:10px;font-weight:600;text-decoration:none;font-size:16px;border:0;cursor:pointer}
+.btn:hover{background:var(--brand-d)}
+.btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand)}
+.btn.ghost:hover{background:var(--tint)}
+a:focus-visible,summary:focus-visible,.btn:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+.hero{padding:84px 0 70px;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.02;letter-spacing:-.035em;margin:0 0 22px;font-weight:700}
+.lead{font-size:19px;color:var(--muted);max-width:52ch;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.badge{background:var(--tint);color:var(--brand);padding:6px 14px;border-radius:99px;font-size:14px;font-weight:600}
+.dial{width:100%;max-width:400px;justify-self:center}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden}
+.stat{padding:26px 22px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-size:34px;letter-spacing:-.03em;color:var(--brand);line-height:1.1}
+.stat span{color:var(--muted);font-size:15px}
+section{padding:84px 0}
+h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.03em;line-height:1.1;margin:0 0 14px}
+.sub{color:var(--muted);max-width:56ch;margin:0 0 40px}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px 22px;text-decoration:none;display:flex;flex-direction:column;gap:8px;transition:border-color .15s}
+.cat:hover{border-color:var(--brand)}
+.cat h3{margin:0;font-size:19px;letter-spacing:-.01em}
+.cat p{margin:0;color:var(--muted);font-size:15px}
+.cat svg{width:34px;height:34px;color:var(--brand);margin-bottom:8px}
+.quality{background:var(--surface);border-block:1px solid var(--line)}
+.qgrid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.checks{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:14px}
+.checks li{display:flex;gap:12px}
+.checks svg{flex:none;width:22px;height:22px;color:var(--brand);margin-top:3px}
+.coa{border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--bg)}
+.coa small{color:var(--muted);display:block;margin-top:10px;font-size:13px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s;border-top:2px solid var(--brand)}
+.step{padding:24px 22px 0 0;counter-increment:s}
+.step::before{content:counter(s);display:block;font-weight:700;font-size:15px;color:var(--brand);margin-bottom:6px}
+.step h3{margin:0 0 6px;font-size:19px}
+.step p{margin:0;color:var(--muted);font-size:15px}
+.faq{max-width:780px}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--brand);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:12px 0 0;color:var(--muted)}
+.final{background:var(--brand);color:var(--on-brand);border-radius:22px;padding:56px 40px;text-align:center}
+.final h2{margin-bottom:10px}
+.final p{margin:0 auto 26px;max-width:46ch;opacity:.9}
+.final .btn{background:var(--on-brand);color:var(--brand)}
+footer{padding:50px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+.fgrid{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-bottom:26px}
+.ruo{background:var(--tint);color:var(--ink);padding:16px 18px;border-radius:10px;font-size:14px}
+@media (max-width:860px){
+  nav ul{display:none}
+  .hero,.qgrid{grid-template-columns:1fr;gap:34px}
+  .dial{max-width:260px}
+  .stats,.cats,.steps{grid-template-columns:1fr 1fr}
+  .stat:nth-child(2){border-right:0}
+  .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .step{padding-bottom:22px}
+  section{padding:60px 0}
+  .final{padding:42px 22px}
+}
+@media (max-width:520px){.cats,.steps{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#inicio" aria-label="Reset, inicio">
+      <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="var(--brand)"/><path d="M22.5 11.5A8 8 0 1 0 24 16" fill="none" stroke="var(--on-brand)" stroke-width="2.6" stroke-linecap="round"/><path d="M17.5 8.5l5.2 2.7-3 4.9" fill="none" stroke="var(--on-brand)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Reset
+    </a>
+    <nav aria-label="Principal"><ul>
+      <li><a href="#catalogo">Catálogo</a></li>
+      <li><a href="#calidad">Calidad</a></li>
+      <li><a href="#pedido">Cómo pedir</a></li>
+      <li><a href="#faq">Preguntas</a></li>
+    </ul></nav>
+    <a class="btn" href="https://www.resetpeptides.mx/productos">Comprar</a>
+  </div>
+</header>
+
+<main id="inicio">
+  <div class="wrap hero">
+    <div>
+      <h1>Compuestos de investigación con COA por lote.</h1>
+      <p class="lead">Reactivos de alta pureza para laboratorio, verificados por HPLC y espectrometría de masas. Enviamos desde Monterrey a todo México.</p>
+      <div class="cta">
+        <a class="btn" href="https://www.resetpeptides.mx/productos">Ver catálogo completo</a>
+        <a class="btn ghost" href="#calidad">Cómo verificamos</a>
+      </div>
+      <div class="badges"><span class="badge">HPLC &gt;99%</span><span class="badge">COA por lote</span><span class="badge">Envío 1–3 días</span></div>
+    </div>
+    <svg class="dial" viewBox="0 0 400 400" role="img" aria-label="Símbolo de reinicio sobre un anillo con marcas de medición">
+      <circle cx="200" cy="200" r="190" fill="var(--tint)"/>
+      <g stroke="var(--brand)" stroke-width="2" opacity=".35">
+        <path d="M200 22v18M200 360v18M22 200h18M360 200h18M74 74l13 13M313 313l13 13M74 326l13-13M313 87l13-13"/>
+      </g>
+      <circle cx="200" cy="200" r="118" fill="var(--brand)"/>
+      <path d="M262 150a80 80 0 1 0 18 50" fill="none" stroke="var(--on-brand)" stroke-width="18" stroke-linecap="round"/>
+      <path d="M222 108l52 28-32 50" fill="none" stroke="var(--on-brand)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>50+</b><span>Referencias en catálogo</span></div>
+      <div class="stat"><b>&gt;99%</b><span>Pureza por HPLC</span></div>
+      <div class="stat"><b>72</b><span>COA publicados</span></div>
+      <div class="stat"><b>32</b><span>Estados con cobertura</span></div>
+    </div>
+  </div>
+
+  <section id="catalogo">
+    <div class="wrap">
+      <h2>Explora por categoría</h2>
+      <p class="sub">Cuatro familias químicas, un mismo estándar de pureza y documentación.</p>
+      <div class="cats">
+        <a class="cat" href="https://www.resetpeptides.mx/categorias/peptidos-cortos">
+          <svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="7" cy="17" r="3.5"/><circle cx="17" cy="17" r="3.5"/><circle cx="27" cy="17" r="3.5"/><path d="M10.5 17h3M20.5 17h3"/></svg>
+          <h3>Cadenas cortas</h3><p>Secuencias de 3 a 20 aminoácidos.</p>
+        </a>
+        <a class="cat" href="https://www.resetpeptides.mx/categorias/analogos-sinteticos">
+          <svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 4l11 6.5v13L17 30 6 23.5v-13z"/><path d="M17 17v13M17 17l11-6.5M17 17L6 10.5"/></svg>
+          <h3>Análogos sintéticos</h3><p>Secuencias modificadas y conjugadas.</p>
+        </a>
+        <a class="cat" href="https://www.resetpeptides.mx/categorias/peptidos-de-cobre">
+          <svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="17" cy="17" r="5"/><circle cx="17" cy="17" r="12"/><path d="M17 5V1M17 33v-4"/></svg>
+          <h3>Complejos de cobre</h3><p>Compuestos con cobre (II) para ensayos.</p>
+        </a>
+        <a class="cat" href="https://www.resetpeptides.mx/categorias/reactivos-y-solventes">
+          <svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 4h8M15 4v9L6 28a2 2 0 0 0 1.8 3h18.4a2 2 0 0 0 1.8-3l-9-15V4"/><path d="M10 22h14"/></svg>
+          <h3>Reactivos y solventes</h3><p>Diluyentes y material de laboratorio.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="calidad" class="quality">
+    <div class="wrap qgrid">
+      <div>
+        <h2>Calidad que puedes revisar</h2>
+        <p class="sub" style="margin-bottom:24px">Cada lote se analiza antes de salir. El certificado lleva el número de lote impreso en tu producto.</p>
+        <ul class="checks">
+          <li><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5l4.5 4.5L18 6"/></svg><span><b>Pureza por HPLC.</b> Cromatografía líquida de alta resolución en cada lote.</span></li>
+          <li><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5l4.5 4.5L18 6"/></svg><span><b>Identidad por espectrometría de masas.</b> Confirma la masa molecular esperada.</span></li>
+          <li><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5l4.5 4.5L18 6"/></svg><span><b>COA público por lote.</b> Consúltalo antes y después de comprar.</span></li>
+        </ul>
+        <a class="btn ghost" href="https://www.resetpeptides.mx/coas">Ver los COA</a>
+      </div>
+      <div class="coa">
+        <svg viewBox="0 0 440 220" role="img" aria-label="Cromatograma de ejemplo con un pico principal" style="width:100%;height:auto">
+          <g stroke="var(--line)"><path d="M40 20v160h380"/><path d="M40 60h380M40 100h380M40 140h380" stroke-dasharray="3 5"/></g>
+          <path d="M40 176 L150 175 L176 172 L196 40 L216 172 L250 174 L420 175" fill="none" stroke="var(--brand)" stroke-width="2.6" stroke-linejoin="round"/>
+          <text x="196" y="30" text-anchor="middle" font-size="13" fill="var(--ink)" font-weight="600">6,35 min</text>
+          <text x="230" y="204" text-anchor="middle" font-size="12" fill="var(--muted)">Tiempo de retención (min)</text>
+        </svg>
+        <small>Ejemplo ilustrativo, no es un reporte real. Los valores están en el COA de cada lote.</small>
+      </div>
+    </div>
+  </section>
+
+  <section id="pedido">
+    <div class="wrap">
+      <h2>Así funciona tu pedido</h2>
+      <p class="sub">Cuatro pasos, con número de rastreo desde el envío.</p>
+      <div class="steps">
+        <div class="step"><h3>Elige</h3><p>Arma tu carrito con las referencias que necesitas.</p></div>
+        <div class="step"><h3>Paga</h3><p>Tarjeta, efectivo o SPEI con Mercado Pago.</p></div>
+        <div class="step"><h3>Enviamos</h3><p>Salida desde Monterrey con guía de rastreo.</p></div>
+        <div class="step"><h3>Recibe</h3><p>Entrega en 1 a 3 días hábiles a todo México.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="padding-top:0">
+    <div class="wrap">
+      <h2>Preguntas frecuentes</h2>
+      <div class="faq" style="margin-top:28px">
+        <details><summary>¿Para qué se usan estos productos?</summary><p>Exclusivamente para investigación de laboratorio in vitro. No son para consumo humano o animal, ni para uso clínico, diagnóstico o veterinario.</p></details>
+        <details><summary>¿Cómo verifican la pureza?</summary><p>Cada lote se analiza por HPLC y se confirma su identidad por espectrometría de masas. Publicamos el Certificado de Análisis por número de lote.</p></details>
+        <details><summary>¿Cuánto tarda el envío?</summary><p>De 1 a 3 días hábiles a todo México, con número de rastreo incluido.</p></details>
+        <details><summary>¿Cómo puedo pagar?</summary><p>Con tarjeta, efectivo o transferencia SPEI a través de Mercado Pago. El procesador gestiona los datos de pago; no los almacenamos.</p></details>
+        <details><summary>¿Cómo guardo los productos?</summary><p>Sigue las indicaciones de almacenamiento del COA y de la etiqueta de cada lote.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" style="padding-top:0">
+    <div class="wrap">
+      <div class="final">
+        <h2>Reactivos con documentación clara.</h2>
+        <p>Consulta el catálogo o escríbenos por WhatsApp y te orientamos con el lote y el COA que necesitas.</p>
+        <a class="btn" href="https://www.resetpeptides.mx/productos">Comprar ahora</a> <a class="btn ghost" style="background:transparent;color:var(--on-brand);border-color:var(--on-brand)" href="https://wa.me/528123512491">Escribir por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a class="logo" href="#inicio" style="margin-bottom:8px">Reset</a><br>Monterrey, NL · México<br>L–V 9:00–18:00</div>
+      <div>WhatsApp +52 81 2351 2491<br>Instagram @reset.pmx</div>
+      <div><a href="#calidad">Calidad</a><br><a href="#faq">Preguntas</a><br><a href="https://www.resetpeptides.mx/aviso-de-privacidad">Aviso de privacidad</a><br><a href="https://www.resetpeptides.mx/terminos-y-condiciones">Términos y condiciones</a></div>
+    </div>
+    <div class="ruo"><b>Solo para investigación (RUO).</b> Uso exclusivo de laboratorio in vitro. No apto para consumo humano o animal, ni para uso clínico, diagnóstico o veterinario.</div>
+    <p style="margin:18px 0 0">© 2026 Reset. Todos los derechos reservados.</p>
+  </div>
+</footer>
+</body>
+</html>
